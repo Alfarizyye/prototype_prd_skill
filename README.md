@@ -1,4 +1,4 @@
-# Access by KAI — E-Wallet Payment Status & Recovery
+# PRD Access by KAI — E-Wallet Payment Status & Recovery
 
 > **PENTING / DISCLAIMER RESMI**:  
 > Proyek ini merupakan **purwarupa demonstrasi UX (*Interactive Frontend UX Prototype*)** independen yang dirancang untuk menggambarkan solusi antarmuka pengguna pada aplikasi mobile **Access by KAI**. Website ini **bukan merupakan aplikasi resmi milik PT Kereta Api Indonesia (Persero)** dan bukan pengganti aplikasi mobile tersebut. Seluruh transaksi pembayaran bersifat **simulasi lokal (*dummy simulation*)**, tidak menggunakan *payment gateway* sungguhan, dan tidak memproses uang riil.
